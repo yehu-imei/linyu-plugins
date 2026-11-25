@@ -1,0 +1,9 @@
+{
+  "id": "room-binding",
+  "name": "绑定寝室",
+  "author": "yehu-imei",
+  "version": "1.1.0",
+  "description": "为首页和桌面小组件筛选寝室设备",
+  "formatVersion": 1,
+  "capabilities": ["device.room-filter"]
+}

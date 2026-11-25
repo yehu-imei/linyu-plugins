@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "plugins": [
+    {
+      "id": "room-binding",
+      "name": "绑定寝室",
+      "author": "yehu-imei",
+      "version": "1.1.0",
+      "description": "为首页和桌面小组件筛选寝室设备",
+      "formatVersion": 1,
+      "capabilities": [
+        "device.room-filter"
+      ],
+      "path": "packages/room-binding-1.1.0.zip",
+      "sha256": "f663866035bfd5c23fb6e30c91fd7ea2f68685f15f86f8065ebab7ff96f074fc"
+    }
+  ]
+}
