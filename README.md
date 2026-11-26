@@ -25,3 +25,5 @@
 现有的[绑定寝室清单](plugins/room-binding/manifest.json)可用作示例。当前绑定寝室包使用 ZIP 根目录的 `manifest.json`，也支持直接导入该 JSON。插件需要新的客户端能力时，请在投稿中写明。
 
 维护者审核后将正式包和 [`catalog.json`](catalog.json) 同步到 Gitee。客户端按目录中的 SHA-256 校验下载包。
+
+更新这批正式插件时保留清单内的 `versionEpoch: 1`，递增 `version`，再更新下载路径和校验值。
