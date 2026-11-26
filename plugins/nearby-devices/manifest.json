@@ -1,0 +1,14 @@
+{
+  "id": "nearby-devices",
+  "name": "附近设备",
+  "author": "yehu-imei",
+  "version": "1.0.0",
+  "description": "查看附近的蓝牙设备",
+  "details": "在首页和支持的桌面小组件上显示附近设备。首页会按信号强度排列，点开可以查看设备详情。删除插件会移除附近设备入口，扫码、查看常用设备和水控所需的蓝牙连接仍可使用。",
+  "formatVersion": 1,
+  "capabilities": [
+    "device.nearby"
+  ],
+  "authorGithubId": 178531070,
+  "versionEpoch": 1
+}

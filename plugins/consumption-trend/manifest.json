@@ -1,0 +1,14 @@
+{
+  "id": "consumption-trend",
+  "name": "消费趋势",
+  "author": "XiaoLoad",
+  "version": "1.0.0",
+  "description": "在账单页查看消费走势",
+  "details": "在账单页切换近七天或本月，按日查看消费金额，支持折线图和柱形图。在开关管理里可控制是否显示趋势卡片，账单列表和原有消费记录仍可查看。",
+  "formatVersion": 1,
+  "capabilities": [
+    "bill.consumption-trend"
+  ],
+  "authorGithubId": 63766325,
+  "versionEpoch": 1
+}

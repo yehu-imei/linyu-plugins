@@ -1,0 +1,13 @@
+{
+  "id": "background",
+  "name": "背景装扮",
+  "author": "王鹏辉",
+  "version": "1.0.0",
+  "description": "自定义主页和使用页背景",
+  "details": "从相册选择图片，分别设置主页和使用页背景。支持调节透明度、模糊和亮度，并可从图片提取主题色。也可以在背景装扮页恢复默认。",
+  "formatVersion": 1,
+  "capabilities": [
+    "appearance.background"
+  ],
+  "versionEpoch": 1
+}
