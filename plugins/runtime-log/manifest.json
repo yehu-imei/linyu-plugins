@@ -1,0 +1,14 @@
+{
+  "id": "runtime-log",
+  "name": "运行日志",
+  "author": "Cainite07",
+  "version": "1.0.0",
+  "description": "查看并导出淋浴运行日志",
+  "details": "查看应用记录的操作和错误，包括设备连接、用水和结算等过程。遇到问题时可导出日志供排查。应用会对手机号、登录凭证等敏感字段做脱敏处理。",
+  "formatVersion": 1,
+  "capabilities": [
+    "diagnostics.runtime-log"
+  ],
+  "authorGithubId": 187083445,
+  "versionEpoch": 1
+}

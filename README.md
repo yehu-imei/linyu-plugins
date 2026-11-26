@@ -1,14 +1,21 @@
 # 淋浴插件（LinYu Plugins）
 
-淋浴插件的投稿、审查和发布记录。安卓客户端从 [Gitee 插件仓库](https://gitee.com/yehu-imei/linyu-plugins)获取已发布的插件。 [淋浴项目](https://github.com/yehu-imei/linyu)
+淋浴插件的投稿、审查和发布记录。Android 和 iOS 客户端通过 [Gitee 插件仓库](https://gitee.com/yehu-imei/linyu-plugins)获取插件。[淋浴项目](https://github.com/yehu-imei/linyu)
 
-## 已发布插件
+## 插件下载
 
-| 插件 | 版本 | 用途 |
+| 插件 | 版本 | 作者 |
 | --- | --- | --- |
-| [绑定寝室](https://raw.githubusercontent.com/yehu-imei/linyu-plugins/main/packages/room-binding-1.1.0.zip) | 1.1.0 | 为首页和桌面小组件筛选寝室设备 |
+| [绑定寝室](packages/room-binding-1.0.0.zip) | v1.0.0 | [yehu-imei](https://github.com/yehu-imei) |
+| [附近设备](packages/nearby-devices-1.0.0.zip) | v1.0.0 | [yehu-imei](https://github.com/yehu-imei) |
+| [消费趋势](packages/consumption-trend-1.0.0.zip) | v1.0.0 | [XiaoLoad](https://github.com/XiaoLoad) |
+| [屏幕常亮](packages/keep-screen-on-1.0.0.zip) | v1.0.0 | [MengQingSSSS](https://github.com/MengQingSSSS) |
+| [背景装扮](packages/background-1.0.0.zip) | v1.0.0 | 王鹏辉 |
+| [运行日志](packages/runtime-log-1.0.0.zip) | v1.0.0 | [Cainite07](https://github.com/Cainite07) |
 
-在安卓端打开「设置 → 插件管理 → ＋ → 去插件市场」即可安装。手动下载的插件包可通过「从文件安装」导入。
+在 App 打开「设置 → 插件管理 → ＋ → 浏览插件仓库」安装，或用「选择文件安装」导入下载的 ZIP。每个插件的详细说明可以在 App 内查看。
+
+插件包包含功能清单，具体功能由客户端提供。清单中的 `author` 是作者显示名，`authorGithubId` 可填 GitHub 数字账号 ID，客户端据此取得当前用户名。`description` 用于卡片简介，`details` 用于详情页。
 
 ## 投稿
 
