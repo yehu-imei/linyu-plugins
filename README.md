@@ -20,3 +20,5 @@
 插件包包含功能清单，具体功能由客户端提供。可以直接导入 [清单 JSON](plugins/room-binding/manifest.json)，也可以使用根目录含 `manifest.json` 的 ZIP。清单的 `description` 是卡片简介，`details` 是详情页说明。`authorGithubId` 可填 GitHub 数字账号 ID，供客户端取得作者当前的用户名。
 
 线上安装读取 [catalog.json](catalog.json)，下载正式 ZIP 后核对 SHA-256。发布新版时，提交新版本的 ZIP，并更新目录中的版本、相对路径和 SHA-256。
+
+更新这批正式插件时保留清单内的 `versionEpoch: 1`，递增 `version`。
