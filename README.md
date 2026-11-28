@@ -9,7 +9,7 @@
 | [绑定寝室](packages/room-binding-1.0.0.zip) | v1.0.0 | [yehu-imei](https://github.com/yehu-imei) |
 | [附近设备](packages/nearby-devices-1.0.0.zip) | v1.0.0 | [yehu-imei](https://github.com/yehu-imei) |
 | [消费趋势](packages/consumption-trend-1.0.0.zip) | v1.0.0 | [XiaoLoad](https://github.com/XiaoLoad) |
-| [屏幕常亮](packages/keep-screen-on-1.0.0.zip) | v1.0.0 | [MengQingSSSS](https://github.com/MengQingSSSS) |
+| [屏幕常亮](packages/keep-screen-on-1.0.1.zip) | v1.0.1 | [MengQingSSSS](https://github.com/MengQingSSSS) |
 | [背景装扮](packages/background-1.0.0.zip) | v1.0.0 | 王鹏辉 |
 | [运行日志](packages/runtime-log-1.0.0.zip) | v1.0.0 | [Cainite07](https://github.com/Cainite07) |
 
