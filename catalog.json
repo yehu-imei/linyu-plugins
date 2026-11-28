@@ -53,7 +53,7 @@
       "id": "keep-screen-on",
       "name": "屏幕常亮",
       "author": "MengQingSSSS",
-      "version": "1.0.1",
+      "version": "1.0.0",
       "description": "在使用页保持屏幕亮起",
       "details": "在开关管理中开启后，淋浴在前台显示使用页时会保持屏幕亮起，方便查看时长和结束用水。离开使用页后恢复设备原有的息屏行为。",
       "formatVersion": 1,
@@ -62,8 +62,8 @@
       ],
       "authorGithubId": 169689978,
       "versionEpoch": 1,
-      "path": "packages/keep-screen-on-1.0.1.zip",
-      "sha256": "5f8087a86313624f19c51995af075810126307a86db5069ae212ae57b61e52e8"
+      "path": "packages/keep-screen-on-1.0.0.zip",
+      "sha256": "21973af0b0f36b11e79b8cbf902d00524536775625808bd3e9228b0ebedb654e"
     },
     {
       "id": "background",
