@@ -95,6 +95,46 @@
       "versionEpoch": 1,
       "path": "packages/runtime-log-1.0.0.zip",
       "sha256": "b430c0b027b62e08706bbb57e8eaa9dcbceaf1a58987f49c6bac4aae01d1728c"
+    },
+    {
+      "id": "auto-deduct",
+      "name": "自动代扣",
+      "author": "yehu-imei",
+      "version": "1.0.0",
+      "description": "开水前自动结清上一笔未支付账单",
+      "details": "安装后可在开关管理中开启。主动开始用水时，淋浴核对本项目的上一笔用水账单与一卡通免密签约状态。确认存在可补扣的上一笔账单时，只补扣这一笔，查到已结清后提示并继续开水。",
+      "formatVersion": 2,
+      "capabilities": [
+        "bill.auto-deduct"
+      ],
+      "authorGithubId": 178531070,
+      "versionEpoch": 1,
+      "apiVersion": 2,
+      "permissions": [
+        "bill.auto-deduct"
+      ],
+      "path": "packages/auto-deduct-1.0.0.zip",
+      "sha256": "01b34ce738408f425005de4e4ebbbfb1ec74e334b2ef640a8f1ea0dae102141e"
+    },
+    {
+      "id": "ble-ignore-occupied",
+      "name": "忽略蓝牙占用",
+      "author": "yehu-imei",
+      "version": "1.0.0",
+      "description": "蓝牙表提示占用时仍尝试开阀",
+      "details": "安装后，连接蓝牙水表时不再因设备返回非空闲状态而按「他人使用中」拦截，而是继续向云端申请费率并写入设备。适合设备状态卡住、遗留记录异常导致无法开水的场景。注意：如果设备确实正在被他人使用，强制开阀会打断对方用水并可能产生计费异常，请先确认设备当前无人使用。删除插件即恢复默认的占用检测。",
+      "formatVersion": 2,
+      "capabilities": [
+        "device.ble-ignore-occupied"
+      ],
+      "authorGithubId": 178531070,
+      "versionEpoch": 1,
+      "apiVersion": 2,
+      "permissions": [
+        "device.ble-ignore-occupied"
+      ],
+      "path": "packages/ble-ignore-occupied-1.0.0.zip",
+      "sha256": "6fc2d3abefbb3ed954a29cbfb317aefbd3d25c42110ca831e7b3bfe8865727b7"
     }
   ]
 }

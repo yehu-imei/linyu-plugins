@@ -1,0 +1,18 @@
+{
+  "id": "auto-deduct",
+  "name": "自动代扣",
+  "author": "yehu-imei",
+  "version": "1.0.0",
+  "description": "开水前自动结清上一笔未支付账单",
+  "details": "安装后可在开关管理中开启。主动开始用水时，淋浴核对本项目的上一笔用水账单与一卡通免密签约状态。确认存在可补扣的上一笔账单时，只补扣这一笔，查到已结清后提示并继续开水。",
+  "formatVersion": 2,
+  "capabilities": [
+    "bill.auto-deduct"
+  ],
+  "authorGithubId": 178531070,
+  "versionEpoch": 1,
+  "apiVersion": 2,
+  "permissions": [
+    "bill.auto-deduct"
+  ]
+}

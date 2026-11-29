@@ -1,0 +1,18 @@
+{
+  "id": "ble-ignore-occupied",
+  "name": "忽略蓝牙占用",
+  "author": "yehu-imei",
+  "version": "1.0.0",
+  "description": "蓝牙表提示占用时仍尝试开阀",
+  "details": "安装后，连接蓝牙水表时不再因设备返回非空闲状态而按「他人使用中」拦截，而是继续向云端申请费率并写入设备。适合设备状态卡住、遗留记录异常导致无法开水的场景。注意：如果设备确实正在被他人使用，强制开阀会打断对方用水并可能产生计费异常，请先确认设备当前无人使用。删除插件即恢复默认的占用检测。",
+  "formatVersion": 2,
+  "capabilities": [
+    "device.ble-ignore-occupied"
+  ],
+  "authorGithubId": 178531070,
+  "versionEpoch": 1,
+  "apiVersion": 2,
+  "permissions": [
+    "device.ble-ignore-occupied"
+  ]
+}

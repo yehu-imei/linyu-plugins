@@ -12,6 +12,8 @@
 | [屏幕常亮](packages/keep-screen-on-1.0.0.zip) | v1.0.0 | [MengQingSSSS](https://github.com/MengQingSSSS) |
 | [背景装扮](packages/background-1.0.0.zip) | v1.0.0 | 王鹏辉 |
 | [运行日志](packages/runtime-log-1.0.0.zip) | v1.0.0 | [Cainite07](https://github.com/Cainite07) |
+| [自动代扣](packages/auto-deduct-1.0.0.zip) | v1.0.0 | [yehu-imei](https://github.com/yehu-imei) |
+| [忽略蓝牙占用](packages/ble-ignore-occupied-1.0.0.zip) | v1.0.0 | [yehu-imei](https://github.com/yehu-imei) |
 
 ## 投稿和发布
 
