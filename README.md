@@ -1,6 +1,6 @@
-# 淋浴插件
+# 淋浴插件（LinYu Plugins）
 
-淋浴 Android 和 iOS 客户端从本仓库读取可用插件和版本。打开「设置 → 插件管理 → ＋ → 浏览插件仓库」即可安装。手动下载的插件包可通过「选择文件安装」导入。
+淋浴插件的投稿、审查和发布记录。Android 和 iOS 客户端通过 [Gitee 插件仓库](https://gitee.com/yehu-imei/linyu-plugins)获取插件。[淋浴项目](https://github.com/yehu-imei/linyu)
 
 ## 插件下载
 
@@ -15,12 +15,17 @@
 | [自动代扣](packages/auto-deduct-1.0.0.zip) | v1.0.0 | [yehu-imei](https://github.com/yehu-imei) |
 | [忽略蓝牙占用](packages/ble-ignore-occupied-1.0.0.zip) | v1.0.0 | [yehu-imei](https://github.com/yehu-imei) |
 
-## 投稿和发布
+在 App 打开「设置 → 插件管理 → ＋ → 浏览插件仓库」安装，或用「选择文件安装」导入下载的 ZIP。每个插件的详细说明可以在 App 内查看。
 
-作者可在 [GitHub 插件仓库](https://github.com/yehu-imei/linyu-plugins)提交 Issue 或 PR。请附上插件名称、版本、作者、功能说明及可审查的配置文件。
+插件包包含功能清单，具体功能由客户端提供。清单中的 `author` 是作者显示名，`authorGithubId` 可填 GitHub 数字账号 ID，客户端据此取得当前用户名。`description` 用于卡片简介，`details` 用于详情页。
 
-插件包包含功能清单，具体功能由客户端提供。可以直接导入 [清单 JSON](plugins/room-binding/manifest.json)，也可以使用根目录含 `manifest.json` 的 ZIP。清单的 `description` 是卡片简介，`details` 是详情页说明。`authorGithubId` 可填 GitHub 数字账号 ID，供客户端取得作者当前的用户名。
+## 投稿
 
-线上安装读取 [catalog.json](catalog.json)，下载正式 ZIP 后核对 SHA-256。发布新版时，提交新版本的 ZIP，并更新目录中的版本、相对路径和 SHA-256。
+- [提交插件或新版](https://github.com/yehu-imei/linyu-plugins/issues/new?template=plugin-submission.md)，填写信息并把 ZIP 拖进 Issue 正文。
+- 也可以 Fork 本仓库并提交 PR，附上可审查的配置和资源。 [查看 PR](https://github.com/yehu-imei/linyu-plugins/pulls)
 
-更新这批正式插件时保留清单内的 `versionEpoch: 1`，递增 `version`。
+现有的[绑定寝室清单](plugins/room-binding/manifest.json)可用作示例。当前绑定寝室包使用 ZIP 根目录的 `manifest.json`，也支持直接导入该 JSON。插件需要新的客户端能力时，请在投稿中写明。
+
+维护者审核后将正式包和 [`catalog.json`](catalog.json) 同步到 Gitee。客户端按目录中的 SHA-256 校验下载包。
+
+更新这批正式插件时保留清单内的 `versionEpoch: 1`，递增 `version`，再更新下载路径和校验值。
