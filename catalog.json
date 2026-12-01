@@ -55,7 +55,7 @@
       "author": "MengQingSSSS",
       "version": "1.0.0",
       "description": "在使用页保持屏幕亮起",
-      "details": "在开关管理中开启后，淋浴在前台显示使用页时会保持屏幕亮起，方便查看时长和结束用水。离开使用页后恢复设备原有的息屏行为。",
+      "details": "在开关管理中开启后，淋浴在前台显示使用页时会保持屏幕亮起，方便查看时长和结束用水。离开使用页后恢复设备原有的息屏行为。首次安装默认关闭。",
       "formatVersion": 1,
       "capabilities": [
         "usage.keep-screen-on"
@@ -63,7 +63,7 @@
       "authorGithubId": 169689978,
       "versionEpoch": 1,
       "path": "packages/keep-screen-on-1.0.0.zip",
-      "sha256": "21973af0b0f36b11e79b8cbf902d00524536775625808bd3e9228b0ebedb654e"
+      "sha256": "c9a0d1d9fe8ca016a7785a3918e46087a85443632e636256fa5b0acf8d118afc"
     },
     {
       "id": "background",
@@ -101,8 +101,8 @@
       "name": "自动代扣",
       "author": "yehu-imei",
       "version": "1.0.0",
-      "description": "开水前自动结清上一笔未支付账单",
-      "details": "安装后可在开关管理中开启。主动开始用水时，淋浴核对本项目的上一笔用水账单与一卡通免密签约状态。确认存在可补扣的上一笔账单时，只补扣这一笔，查到已结清后提示并继续开水。",
+      "description": "开水前自动结清未支付的水费账单",
+      "details": "安装后默认对当前登录账户开启（可在开关管理中按账户独立关闭）。通过应用、桌面小组件或控制中心主动开始用水时，淋浴会先查询当前登录项目的未支付水费账单（含往日遗留账单与无订单号的蓝牙账单），自动发起代扣并在确认结清后继续开水；若代扣结果未知则保留防重保护并提示到账单页核对。",
       "formatVersion": 2,
       "capabilities": [
         "bill.auto-deduct"
@@ -114,15 +114,15 @@
         "bill.auto-deduct"
       ],
       "path": "packages/auto-deduct-1.0.0.zip",
-      "sha256": "01b34ce738408f425005de4e4ebbbfb1ec74e334b2ef640a8f1ea0dae102141e"
+      "sha256": "dfe1e4d62ece9114d45c8117fa22259837b3fe4503a35f8e62ec842ea80bc3b4"
     },
     {
       "id": "ble-ignore-occupied",
-      "name": "忽略蓝牙占用",
+      "name": "抢占开阀（开发中）",
       "author": "yehu-imei",
       "version": "1.0.0",
-      "description": "蓝牙表提示占用时仍尝试开阀",
-      "details": "安装后，连接蓝牙水表时不再因设备返回非空闲状态而按「他人使用中」拦截，而是继续向云端申请费率并写入设备。适合设备状态卡住、遗留记录异常导致无法开水的场景。注意：如果设备确实正在被他人使用，强制开阀会打断对方用水并可能产生计费异常，请先确认设备当前无人使用。删除插件即恢复默认的占用检测。",
+      "description": "蓝牙表被占用或状态异常时支持强制重开",
+      "details": "安装后，在已确认被占用或状态滞留的蓝牙水表详情页提供「结束并开始」入口（需二次确认）。操作时会先通过蓝牙关闭当前阀门，确认设备回到空闲状态后再向云端申请费率并开启你的计费，避免在运行态直接下单造成预扣挂单。注意：若现场确实有人正在用水，此操作会直接中断对方出水，请确认现场无人使用后再继续。卸载插件即移除该入口。",
       "formatVersion": 2,
       "capabilities": [
         "device.ble-ignore-occupied"
@@ -134,7 +134,7 @@
         "device.ble-ignore-occupied"
       ],
       "path": "packages/ble-ignore-occupied-1.0.0.zip",
-      "sha256": "6fc2d3abefbb3ed954a29cbfb317aefbd3d25c42110ca831e7b3bfe8865727b7"
+      "sha256": "eac8f4ebb30db0d444d6c9e3c7044ecbfd494830cdc2f67f681208751e3f2b04"
     }
   ]
 }

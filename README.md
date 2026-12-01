@@ -13,7 +13,7 @@
 | [背景装扮](packages/background-1.0.0.zip) | v1.0.0 | 王鹏辉 |
 | [运行日志](packages/runtime-log-1.0.0.zip) | v1.0.0 | [Cainite07](https://github.com/Cainite07) |
 | [自动代扣](packages/auto-deduct-1.0.0.zip) | v1.0.0 | [yehu-imei](https://github.com/yehu-imei) |
-| [忽略蓝牙占用](packages/ble-ignore-occupied-1.0.0.zip) | v1.0.0 | [yehu-imei](https://github.com/yehu-imei) |
+| [抢占开阀（开发中）](packages/ble-ignore-occupied-1.0.0.zip) | v1.0.0 | [yehu-imei](https://github.com/yehu-imei) |
 
 在 App 打开「设置 → 插件管理 → ＋ → 浏览插件仓库」安装，或用「选择文件安装」导入下载的 ZIP。每个插件的详细说明可以在 App 内查看。
 
